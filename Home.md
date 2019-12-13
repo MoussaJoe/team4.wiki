@@ -3,6 +3,8 @@ App name
 Les Titans
 
 App description
+It is an application for information sharing between UADB delegates and students.
+It will also allow students to give their opinion on certain problems of the university.
 
 Idea Proposal
 
