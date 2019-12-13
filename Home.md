@@ -1,6 +1,6 @@
 App name
 
-Team
+Les Titans
 
 App description
 
