@@ -7,13 +7,13 @@ It is an application for information sharing between UADB delegates and students
 It will also allow students to give their opinion on certain problems of the university.
 
 # Idea Proposal
-Why: Inciter les étudiants a donner leurs avis sur un problème existant (restaurant, salle de classe, logement...),notamment aider la CE-UADB a la prise de décision.
-who: Etudiants de l'UADB
-what: Publication communiques de la CE-UADB
+### Why: Inciter les étudiants a donner leurs avis sur un problème existant (restaurant, salle de classe, logement...),notamment aider la CE-UADB a la prise de décision.
+### who: Etudiants de l'UADB
+### what: Publication communiques de la CE-UADB
       Publication des menus journaliers du restaurant
       Avis des étudiants sur le menu
       Publication d'événements (culture, religion, éducation...)
-where: Université Alioune Diop
+### where: Université Alioune Diop
 ### Portrait et Prénom:
 Etudiant
 ### Details:
