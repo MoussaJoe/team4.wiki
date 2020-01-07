@@ -3,22 +3,23 @@
 Les Titans
 
 # App description
-It is an application for information sharing between UADB delegates and students.
-It will also allow students to give their opinion on certain problems at the university.
+Il s'agit d'une application de partage d'informations entre les délégués de l'UADB(Université Alioune Diop de Bambey) et les étudiants.
+Il permettra également aux étudiants de donner leur avis sur certains problèmes de l'université.
 
 # Idea Proposal
 ### Why: 
-Inciter les étudiants a donner leurs avis sur un problème existant (restaurant, salle de classe, logement...),notamment aider la CE-UADB a la prise de décision.
-### who: 
-Etudiants de l'UADB
-### what: 
+Inciter les étudiants a donner leurs avis sur un problème existant (restaurant, salle de classe, logement...),notamment aider la CE-UADB (Coordination des Etudiants de l'Université Alioune Diop de Bambey) à la prise de décision.
+Ce qui est noté dans l'université c'est qu'il y a une minaurité qui prend les décisions qui concernent tous les étudiants. Notre application permettra une gestion plus participative et inclusive des étudiants envers la prise de décisions en permettant aux étudiants de savoir ce qui ce passe en temps réel et de pouvoir donner leurs avis.
+### Who: 
+Etudiants de l'Université Alioune Diop de Bambey
+### What: 
       Publication communiques de la CE-UADB
       Publication des menus journaliers du restaurant
       Avis des étudiants sur le menu
       Publication d'événements (culture, religion, éducation...)
 ### where:
  Université Alioune Diop
-### Portrait et Prénom:
+# Portrait et Prénom:
 Etudiant
 ### Details:
 * Délégué
