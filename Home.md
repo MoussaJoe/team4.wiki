@@ -17,7 +17,7 @@ Etudiants de l'Université Alioune Diop de Bambey
       Publication des menus journaliers du restaurant
       Avis des étudiants sur le menu
       Publication d'événements (culture, religion, éducation...)
-### where:
+### Where:
  Université Alioune Diop
 # Portrait et Prénom:
 Etudiant
