@@ -13,10 +13,10 @@ Ce qui est noté dans l'université c'est qu'il y a une minaurité qui prend les
 ### Who: 
 Etudiants de l'Université Alioune Diop de Bambey
 ### What: 
-      Publication communiques de la CE-UADB (Coordination des Etudiants de l'Université Alioune Diop de Bambey)
-      Publication des menus journaliers du restaurant
-      Avis des étudiants sur le menu
-      Publication d'événements (culture, religion, éducation...)
+ Publication communiques de la CE-UADB (Coordination des Etudiants de l'Université Alioune Diop de Bambey)
+ Publication des menus journaliers du restaurant
+ Avis des étudiants sur le menu
+ Publication d'événements (culture, religion, éducation...)
 ### Where:
  Université Alioune Diop
 # Portrait et Prénom:
