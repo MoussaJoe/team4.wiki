@@ -7,7 +7,8 @@ Daily UADB
 <tr><td>Ousmane Ndiaye</td><td>Développeur</td><td>ousmane.ndiaye8518@gmail.com</td></tr>
 <tr><td>Ibrahim Datte</td><td>Développeur, Scrum master</td><td>ibrahimdatt@gmail.com</td></tr>
 </table>
-# App description
+
+## App description
 Il s'agit d'une application de partage d'informations entre les délégués de l'UADB(Université Alioune Diop de Bambey) et les étudiants.
 Il permettra également aux étudiants de donner leur avis sur certains problèmes de l'université.
 
@@ -28,7 +29,8 @@ Etudiant
 
 Calendar
 
-# Product Backlog      https://docs.google.com/spreadsheets/d/1qLRXZRWVrZbnfcBAlQF8Qa3Gh8f9stdKldIw6d8AbNk/edit#gid=8
+## Product Backlog      
+* [Product Backlog](https://docs.google.com/spreadsheets/d/1qLRXZRWVrZbnfcBAlQF8Qa3Gh8f9stdKldIw6d8AbNk/edit#gid=8)
 
 Architecture & Design
 
