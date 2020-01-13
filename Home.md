@@ -7,25 +7,13 @@ Daily UADB
 <tr><td>Ousmane Ndiaye</td><td>Développeur</td><td>ousmane.ndiaye8518@gmail.com</td></tr>
 <tr><td>Ibrahim Datte</td><td>Développeur, Scrum master</td><td>ibrahimdatt@gmail.com</td></tr>
 </table>
-
 # App description
 Il s'agit d'une application de partage d'informations entre les délégués de l'UADB(Université Alioune Diop de Bambey) et les étudiants.
 Il permettra également aux étudiants de donner leur avis sur certains problèmes de l'université.
 
-# Idea Proposal
+## Idea Proposal
+* [idea proposal](https://docs.google.com/document/d/1m_2haB0L12wuhP6ngIzIqJ2nfNLknxBvxIY1PtS3rsE/edit#)
 
-### Why: 
-Inciter les étudiants a donner leurs avis sur un problème existant (restaurant, salle de classe, logement...),notamment aider la CE-UADB (Coordination des Etudiants de l'Université Alioune Diop de Bambey) à la prise de décision.
-Ce qui est noté dans l'université c'est qu'il y a une minaurité qui prend les décisions qui concernent tous les étudiants. Notre application permettra une gestion plus participative et inclusive des étudiants envers la prise de décisions en permettant aux étudiants de savoir ce qui ce passe en temps réel et de pouvoir donner leurs avis.
-### Who: 
-Etudiants de l'Université Alioune Diop de Bambey
-### What: 
- Publication communiques de la CE-UADB (Coordination des Etudiants de l'Université Alioune Diop de Bambey)
- Publication des menus journaliers du restaurant
- Avis des étudiants sur le menu
- Publication d'événements (culture, religion, éducation...)
-### Where:
- Université Alioune Diop
 # Portrait et Prénom:
 Etudiant
 ### Details:
