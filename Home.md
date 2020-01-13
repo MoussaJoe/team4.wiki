@@ -1,12 +1,19 @@
-# App name
-
-Les Titans
+## App name
+Daily UADB
+## Team
+<table>
+<tr><th>Name</th><th>Role</th><th>Contact</th></tr>
+<tr><td>Moussa Diegane Sarr</td><td>Développeur, Product owner</td><td>moussadiegane@uadb.edu.sn</td></tr>
+<tr><td>Ousmane Ndiaye</td><td>Développeur</td><td>ousmane.ndiaye8518@gmail.com</td></tr>
+<tr><td>Ibrahim Datte</td><td>Développeur, Scrum master</td><td>ibrahimdatt@gmail.com</td></tr>
+</table>
 ![l'equipe](https://github.com/MoussaJoe/team4/blob/master/team4.JPG)
 # App description
 Il s'agit d'une application de partage d'informations entre les délégués de l'UADB(Université Alioune Diop de Bambey) et les étudiants.
 Il permettra également aux étudiants de donner leur avis sur certains problèmes de l'université.
 
 # Idea Proposal
+
 ### Why: 
 Inciter les étudiants a donner leurs avis sur un problème existant (restaurant, salle de classe, logement...),notamment aider la CE-UADB (Coordination des Etudiants de l'Université Alioune Diop de Bambey) à la prise de décision.
 Ce qui est noté dans l'université c'est qu'il y a une minaurité qui prend les décisions qui concernent tous les étudiants. Notre application permettra une gestion plus participative et inclusive des étudiants envers la prise de décisions en permettant aux étudiants de savoir ce qui ce passe en temps réel et de pouvoir donner leurs avis.
