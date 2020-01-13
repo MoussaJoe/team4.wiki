@@ -7,7 +7,7 @@ Daily UADB
 <tr><td>Ousmane Ndiaye</td><td>Développeur</td><td>ousmane.ndiaye8518@gmail.com</td></tr>
 <tr><td>Ibrahim Datte</td><td>Développeur, Scrum master</td><td>ibrahimdatt@gmail.com</td></tr>
 </table>
-![l'equipe](https://github.com/MoussaJoe/team4/blob/master/team4.JPG)
+
 ## App description
 Il s'agit d'une application de partage d'informations entre les délégués de l'UADB(Université Alioune Diop de Bambey) et les étudiants.
 Il permettra également aux étudiants de donner leur avis sur certains problèmes de l'université.
