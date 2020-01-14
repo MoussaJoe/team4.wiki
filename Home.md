@@ -39,6 +39,7 @@ Calendar
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1qLRXZRWVrZbnfcBAlQF8Qa3Gh8f9stdKldIw6d8AbNk/edit#gid=8)
 
 Architecture & Design
+[Architecture Design](https://docs.google.com/document/d/1NvzLy96pRVYO6xukx4vHIMw0MSHkEz6QlrxgK0uD5y8/edit)
 
 Content
 
