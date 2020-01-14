@@ -6,7 +6,7 @@ Daily UADB
 <tr><td>Moussa Diegane Sarr</td><td>Développeur, Product owner</td><td>
 <a href="mailto:moussadiegane.sarr@uadb.edu.sn">moussadiegane.sarr@uadb.edu.sn</a>
 </td></tr>
-<tr><td>Ousmane Ndiaye</td><td>Développeur</td><td>
+<tr><td>Ousmane Ndiaye</td><td>Développeur, Team Leader</td><td>
 <a href="mailto:ousmane.ndiaye8518@gmail.com">ousmane.ndiaye8518@gmail.com</a>
 </td></tr>
 <tr><td>Ibrahim Datte</td><td>Développeur, Scrum master</td><td>
