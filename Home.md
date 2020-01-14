@@ -21,15 +21,6 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
 ## Idea Proposal
 * [idea proposal](https://docs.google.com/document/d/1m_2haB0L12wuhP6ngIzIqJ2nfNLknxBvxIY1PtS3rsE/edit#)
 
-# Portrait et Prénom:
-Etudiant
-### Details:
-* Délégué
-* Défendre les intérets matériels et moraux des étudiants 
-### But
-* Ce produit lui permettra récupérer l'ensemble des avis des étudiants sur un problème donne avant la prise de décision.
-* La mésentente et le manque d'information.
- 
 
 (including the testing of the idea, the persona etc.)
 
