@@ -39,12 +39,17 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
 
 ## Content
 ## Process
+## Process
 ### Sprint 1
-* Sprint planning
-     **Sprint goal **: US **3** (Inscription utilisateur), **4** (Connexion Utilisateur), **2** (Page d'acceuil pour chaque utilisateur)
+* Sprint planning <br>
+     **Sprint goal**: US **3** (Inscription utilisateur), **4** (Connexion Utilisateur), **2** (Page d'acceuil pour chaque utilisateur)
 * Scrum
-* Sprint demo - video and apk (or equivalent)
-* Spring retrospective
+  En ligne sur Slack
+* Sprint demo 
+   apk (http:lien)
+   video (http//:lien)
+* Spring rétrospective
+   
 ### Sprint 2
 
 * Sprint planning
