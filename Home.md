@@ -39,17 +39,16 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
 
 ## Content
 ## Process
-## Process
 ### Sprint 1
 * Sprint planning <br>
      **Sprint goal**: US **3** (Inscription utilisateur), **4** (Connexion Utilisateur), **2** (Page d'acceuil pour chaque utilisateur)
-* Scrum
+* Scrum <br>
   En ligne sur Slack
-* Sprint demo 
+* Sprint demo <br>
    apk (http:lien)
    video (http//:lien)
-* Spring rétrospective
-   [Sprint 1 - retrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-1---r%C3%A9trospective)
+* Spring rétrospective <br>
+   * [Sprint 1 - retrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-1---r%C3%A9trospective)
 ### Sprint 2
 
 * Sprint planning
