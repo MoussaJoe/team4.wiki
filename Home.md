@@ -29,7 +29,7 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
 ## Calendar
 * Sprint 1- 20 janvier au 27 janvier 2020
 * Sprint 2- 27 janvier au 03 février 2020
-* Sprint 3- 03 février au 10 février 2020
+* Sprint 3- 03 février au 10 février 2020 <br>
   10 Heures / semaine / etudiants
 ## Product Backlog      
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1qLRXZRWVrZbnfcBAlQF8Qa3Gh8f9stdKldIw6d8AbNk/edit#gid=8)
@@ -41,7 +41,7 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
 ## Process
 ### Sprint 1
 * Sprint planning
-     Sprint goal : US 3 (Inscription utilisateur), 4 (Connexion Utilisateur), 2 (Page d'acceuil pour chaque utilisateur)
+     **Sprint goal **: US **3** (Inscription utilisateur), **4** (Connexion Utilisateur), **2** (Page d'acceuil pour chaque utilisateur)
 * Scrum
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
