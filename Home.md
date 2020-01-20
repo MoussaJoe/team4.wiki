@@ -27,6 +27,9 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
 (including the testing of the idea, the persona etc.)
 
 Calendar
+* Sprint 1- 20 janvier au 27 janvier 2020
+* Sprint 2- 27 janvier au 03 février 2020
+* Sprint 3- 03 février au 10 février 2020
 
 ## Product Backlog      
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1qLRXZRWVrZbnfcBAlQF8Qa3Gh8f9stdKldIw6d8AbNk/edit#gid=8)
