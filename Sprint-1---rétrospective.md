@@ -1,13 +1,17 @@
-US implémentés :
-    Nombre de US implémentés?
-    Quels sont les problèmes rencontres par l'équipe?
+Sprint goal :
 
-    Qu'est ce que l'équipe fait bien?
-    
-    Qu'est ce que l'équipe devrait améliorer?
+US implantees :
 
-     Qualité et évolution du Product Backlog
-    
-     Burndown chart :
+Nombre de US implantees versus plannifiees :
 
-    Statistics de GitHub :
+Quels sont les problemes rencontres par l'equipe ?
+
+Qu'est-ce que l'equipe fait bien ?
+
+Qu'est-ce que l'equipe devrait ameliorer ?
+
+Qualite et evolution du Product Backlog :
+
+Burndown chart :
+
+Statistics de GitHub :
