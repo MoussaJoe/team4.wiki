@@ -19,8 +19,9 @@ Nous devrons comprendre l'ensemble de requêtes à effectuer pour insérer, modi
 Nous devrons comprendre git avec l'ensemble de ses commandes.
 
 ### Qualité et évolution du Produit Backlog :
-Pour le moment on y a pas apporté de changement. Le Backlog reste maintenu pour le moment.
+Pour le moment on y a pas apporté de changement. Le Backlog reste maintenu.
 
 ### Burndown chart :
 
 ### Statistique de GitHub :
+* [Statistiques](https://github.com/MoussaJoe/team4/pulse)
