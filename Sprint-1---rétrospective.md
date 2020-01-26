@@ -1,6 +1,8 @@
-### Sprint goal : US 3 (Inscription utilisateur), 4 (Connexion Utilisateur), 2 (Page d’accueil pour chaque utilisateur)
+### Sprint goal : 
+US 3 (Inscription utilisateur), 4 (Connexion Utilisateur), 2 (Page d’accueil pour chaque utilisateur)
 
-### US implantées : US 3 (Inscription utilisateur), 4 (Connexion Utilisateur), 2 (Page d’accueil pour chaque utilisateur)
+### US implantées : 
+US 3 (Inscription utilisateur), 4 (Connexion Utilisateur), 2 (Page d’accueil pour chaque utilisateur)
 
 ### Nombre de US implantées versus planifiées :
 3/3
