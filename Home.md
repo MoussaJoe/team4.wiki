@@ -14,7 +14,7 @@ Daily UADB
 </td></tr>
 </table>
 
-![Image de l'équipe](https://github.com/MoussaJoe/team4/blob/master/Team4.jpg)
+![Image de l'équipe](https://github.com/MoussaJoe/team4/blob/master/Team4Re.jpg)
 
 ## App description
 Il s'agit d'une application de partage d'informations entre les délégués de l'UADB(Université Alioune Diop de Bambey) et les étudiants.
