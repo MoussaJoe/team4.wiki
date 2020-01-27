@@ -58,7 +58,7 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
    apk
    video
 * Spring rétrospective <br>
-   * 
+   * [sprint 2 rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-2-r%C3%A9trospective)
 ### Sprint 3
 
 * Sprint planning
