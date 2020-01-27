@@ -50,11 +50,15 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
 * Spring rétrospective <br>
    * [Sprint 1 - retrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-1---r%C3%A9trospective)
 ### Sprint 2
-
-* Sprint planning
-* Scrum
-* Sprint demo - video and apk (or equivalent)
-* Spring retrospective
+* Sprint planning <br>
+     
+* Scrum <br>
+  En ligne sur Slack
+* Sprint demo <br>
+   apk
+   video
+* Spring rétrospective <br>
+   * 
 ### Sprint 3
 
 * Sprint planning
