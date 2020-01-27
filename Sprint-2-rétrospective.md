@@ -1,4 +1,5 @@
 ### Sprint goal : 
+US **5** (Publication d'annonce), **8** (Boite à idée), **9** (Menu restaurant)
 
 ### US implantées : 
 
