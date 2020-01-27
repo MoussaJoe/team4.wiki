@@ -45,7 +45,7 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
 * Scrum <br>
   En ligne sur Slack
 * Sprint demo <br>
-   * apk ([ICI](https://github.com/MoussaJoe/team4/blob/master/app-debug.apk)) <br>
+   * [apk](https://github.com/MoussaJoe/team4/blob/master/app-debug.apk) <br>
    * [Video Youtube](https://youtu.be/UyHufPD_R70)
 * Spring rétrospective <br>
    * [Sprint 1 - retrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-1---r%C3%A9trospective)
