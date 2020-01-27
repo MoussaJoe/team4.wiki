@@ -55,8 +55,8 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
 * Scrum <br>
   En ligne sur Slack
 * Sprint demo <br>
-   apk
-   video
+   * apk
+   * video
 * Spring rétrospective <br>
    * [sprint 2 rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-2-r%C3%A9trospective)
 ### Sprint 3
