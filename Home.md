@@ -17,27 +17,23 @@ Daily UADB
 ![Image de l'équipe](https://github.com/MoussaJoe/team4/blob/master/Team4Re.jpg)
 
 ## App description
-Il s'agit d'une application de partage d'informations entre les délégués de l'UADB(Université Alioune Diop de Bambey) et les étudiants.
-Il permettra également aux étudiants de donner leur avis sur certains problèmes de l'université.
+Il s'agit d'une application de partage d'informations entre les délégués de l'UADB (Université Alioune Diop de Bambey) et les étudiants. Elle permettra également aux étudiants de donner leur avis sur certains problèmes de l'université.
 
 ## Idea Proposal
 * [idea proposal](https://docs.google.com/document/d/1m_2haB0L12wuhP6ngIzIqJ2nfNLknxBvxIY1PtS3rsE/edit#)
-
-
-(including the testing of the idea, the persona etc.)
 
 ## Calendar
 * Sprint 1- 20 janvier au 27 janvier 2020
 * Sprint 2- 27 janvier au 03 février 2020
 * Sprint 3- 03 février au 10 février 2020 <br>
   10 Heures / semaine / personne
+
 ## Product Backlog      
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1qLRXZRWVrZbnfcBAlQF8Qa3Gh8f9stdKldIw6d8AbNk/edit#gid=8)
 
 ## Architecture & Design
 * [Architecture Design](https://docs.google.com/document/d/1NvzLy96pRVYO6xukx4vHIMw0MSHkEz6QlrxgK0uD5y8/edit)
 
-## Content
 ## Process
 ### Sprint 1
 * Sprint planning <br>
@@ -49,6 +45,7 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
    * [Video Youtube](https://youtu.be/UyHufPD_R70)
 * Spring rétrospective <br>
    * [Sprint 1 - retrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-1---r%C3%A9trospective)
+
 ### Sprint 2
 * Sprint planning <br>
    **Sprint goal**: US **5** (Publication d'annonce), **8** (Boite à idée), **9** (Menu restaurant) 
@@ -60,6 +57,7 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
    * video
 * Spring rétrospective <br>
    * [sprint 2 rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-2-r%C3%A9trospective)
+
 ### Sprint 3
 
 * Sprint planning
@@ -69,6 +67,8 @@ Il permettra également aux étudiants de donner leur avis sur certains problèm
 * Final presentation
 
 ## Poster
+
+## Presentation
 
 ## Tools
 * [tools](https://github.com/MoussaJoe/team4/wiki/Outil)
