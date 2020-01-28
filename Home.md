@@ -37,7 +37,7 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
 ## Process
 ### Sprint 1
 * Sprint planning <br>
-     **Sprint goal**: US **3** (Inscription utilisateur), **4** (Connexion Utilisateur), **2** (Page d'acceuil pour chaque utilisateur)
+     **Sprint goal**: US **3** (Inscription utilisateur), **4** (Connexion Utilisateur), **2** (Page d'accueil pour chaque utilisateur)
 * Scrum <br>
   En ligne sur Slack
 * Sprint demo <br>
