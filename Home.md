@@ -14,7 +14,7 @@ Daily UADB
 </td></tr>
 </table>
 
-![Image de l'équipe](https://github.com/MoussaJoe/team4/blob/master/Team4Re.jpg)
+![Photo de l'équipe](https://github.com/MoussaJoe/team4/blob/master/Team4Re.jpg)
 
 ## App description
 Il s'agit d'une application de partage d'informations entre les délégués de l'UADB (Université Alioune Diop de Bambey) et les étudiants. Elle permettra également aux étudiants de donner leur avis sur certains problèmes de l'université.
@@ -25,8 +25,8 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
 ## Calendar
 * Sprint 1- 20 janvier au 27 janvier 2020
 * Sprint 2- 27 janvier au 03 février 2020
-* Sprint 3- 03 février au 10 février 2020 <br>
-  10 Heures / semaine / personne
+* Sprint 3- 03 février au 10 février 2020
+* 10 Heures / semaine / personne
 
 ## Product Backlog      
 * [Product Backlog](https://docs.google.com/spreadsheets/d/1qLRXZRWVrZbnfcBAlQF8Qa3Gh8f9stdKldIw6d8AbNk/edit#gid=8)
@@ -44,7 +44,7 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
    * [apk](https://github.com/MoussaJoe/team4/blob/master/app-debug.apk) <br>
    * [Video Youtube](https://youtu.be/UyHufPD_R70)
 * Spring rétrospective <br>
-   * [Sprint 1 - retrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-1---r%C3%A9trospective)
+   * [Rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-1---r%C3%A9trospective)
 
 ### Sprint 2
 * Sprint planning <br>
@@ -71,4 +71,4 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
 ## Presentation
 
 ## Tools
-* [tools](https://github.com/MoussaJoe/team4/wiki/Outil)
+* [Tools](https://github.com/MoussaJoe/team4/wiki/Outil)
