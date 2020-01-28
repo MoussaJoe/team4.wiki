@@ -2,7 +2,7 @@
 US 3 (Inscription utilisateur), 4 (Connexion Utilisateur), 2 (Page d’accueil pour chaque utilisateur)
 
 ### US implantées : 
-US 3 (Inscription utilisateur), 4 (Connexion Utilisateur), 2 (Page d’accueil pour chaque utilisateur)
+US 3 (Inscription utilisateur), 4 (Connexion Utilisateur)
 
 ### Nombre de US implantées versus planifiées :
 3/3
