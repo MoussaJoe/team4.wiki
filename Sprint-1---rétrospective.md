@@ -5,7 +5,7 @@ US 3 (Inscription utilisateur), 4 (Connexion Utilisateur), 2 (Page d’accueil p
 US 3 (Inscription utilisateur), 4 (Connexion Utilisateur)
 
 ### Nombre de US implantées versus planifiées :
-3/3
+3/2
 
 ### Quels sont les problèmes rencontrés par l’équipe ?
 On a rencontré des problèmes avec firebase et surtout avec GitHub. Avec firebase, on a eu du mal a insérer des données dans la base. Le fait est qu'avec GitHub quand l'un d'entre nous effectue un push si un autre effectue un pull pour récupérer les dernières modifications, ça écrase l’ensemble des ses travaux même ceux qu'il a comité de l'autre.
