@@ -67,7 +67,7 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
    * apk
    * video
 
-* Spring retrospective
+*[sprint 3 rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-3-r%C3%A9trospective)
 * Final presentation
 
 ## Poster
