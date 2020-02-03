@@ -1,5 +1,5 @@
 ### Sprint goal : 
-**Sprint goal**: US **6** (Voir publication(s)), **7** (Commentaire), **11** (Liste des chambres), **13** (Déconnexion), **14** (Publication d'activités)
+ US **6** (Voir publication(s)), **7** (Commentaire), **11** (Liste des chambres), **13** (Déconnexion), **14** (Publication d'activités)
 
 ### US implantées : 
 
