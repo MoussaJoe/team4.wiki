@@ -54,7 +54,7 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
   En ligne sur Slack
 * Sprint demo <br>
    * apk
-   * video
+   * [video](https://youtu.be/K1ajlK_9bPI)
 * Spring rétrospective <br>
    * [sprint 2 rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-2-r%C3%A9trospective)
 
