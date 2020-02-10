@@ -65,7 +65,7 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
   En ligne sur Slack
 * Sprint demo - video and apk (or equivalent)
    * [apk](https://github.com/MoussaJoe/team4/blob/master/app-debug-Sprint3.apk)
-   * video
+   * [Video-Sprint3](https://youtu.be/pzmFPFZgZ5U)
 
 * [sprint 3 rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-3-r%C3%A9trospective)
 * Final presentation
