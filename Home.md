@@ -64,7 +64,7 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
 * Scrum <br>
   En ligne sur Slack
 * Sprint demo - video and apk (or equivalent)
-   * apk
+   * [apk](https://github.com/MoussaJoe/team4/blob/master/app-debug-Sprint3.apk)
    * video
 
 * [sprint 3 rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-3-r%C3%A9trospective)
