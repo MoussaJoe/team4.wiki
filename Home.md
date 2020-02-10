@@ -75,4 +75,4 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
 ## Presentation
 
 ## Tools
-* [Tools](https://github.com/MoussaJoe/team4/wiki/Outil)
+* [Tools](https://github.com/MoussaJoe/team4/wiki/Outils)
