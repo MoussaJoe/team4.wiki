@@ -68,7 +68,8 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
    * [Video-Sprint3](https://youtu.be/pzmFPFZgZ5U)
 
 * [sprint 3 rétrospective](https://github.com/MoussaJoe/team4/wiki/Sprint-3-r%C3%A9trospective)
-* Final presentation
+* [Final video](https://www.youtube.com/watch?v=fz4vP96ah7c&feature=youtu.be)
+* [Final apk](https://github.com/MoussaJoe/team4/blob/master/app-debug-final.apk)
 
 ## Poster
 
