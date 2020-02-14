@@ -73,6 +73,7 @@ Il s'agit d'une application de partage d'informations entre les délégués de l
 ## Poster
 
 ## Presentation
+* [présentation finale](https://docs.google.com/presentation/d/1T2vqCykTJq_awUsmEXfPaNONWOHWR_bLBzYHMLaB97M/edit#slide=id.gcb9a0b074_1_0)
 
 ## Tools
 * [Tools](https://github.com/MoussaJoe/team4/wiki/Outils)
